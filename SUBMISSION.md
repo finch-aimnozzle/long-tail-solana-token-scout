@@ -68,9 +68,7 @@ there is no mock chain data.
 
 ## Links
 
-- GitHub repo: https://github.com/finch-aimnozzle/long-tail-solana-token-scout
-  *(pending push — gh CLI auth expired on the build VM; repo goes public as
-  soon as auth is restored. Code is complete and committed locally.)*
+- GitHub repo: https://github.com/finch-aimnozzle/long-tail-solana-token-scout (public)
 - Demo video (≤3 min): `demo/long-tail-scout-demo.mp4` in the repo
   (script: `demo/SCRIPT.md`; live agent capture:
   `demo/agent-live-output.txt`)
@@ -92,6 +90,6 @@ there is no mock chain data.
 - [x] Agent LIVE run with Analyst key — ranked table returned
       (`demo/agent-live-output.txt`, 11 Dec 2026)
 - [x] `.env` git-ignored, key never committed
-- [ ] Public GitHub repo pushed (blocked on gh auth)
+- [x] Public GitHub repo pushed (11 Dec 2026)
 - [ ] Demo video uploaded / linked in form
 - [ ] Form submitted before 15 Dec 2026 23:59 UTC
