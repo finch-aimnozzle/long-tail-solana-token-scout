@@ -1,0 +1,15 @@
+
+=== Scout cycle 2026-12-11T03:12:12.718Z — source: LIVE ===
+ #  SCORE GRADE  SYMBOL        LIQUIDITY      VOL24H     24H%   FLAGS
+ 1     91 A      CASH          $  2,674,139 $ 4,036,846   -0.1%  
+ 2     89 A      WETH          $  3,507,057 $ 6,233,939   -2.4%  
+ 3     87 A      ZEC           $  2,822,883 $ 8,301,456   -6.9%  
+ 4     87 A      ETCHY         $    220,029 $   977,886  +52.1%  
+ 5     83 A      STONK         $    972,927 $ 1,067,437  -14.7%  
+ 6     80 A      Punch         $    130,981 $   335,040  +42.1%  
+ 7     79 A      CLAUDIA       $    497,242 $   777,383  -10.0%  
+ 8     78 A      $WIF          $  3,268,455 $   351,104   -1.3%  
+ 9     77 A      USELESS       $  2,195,149 $   321,840   -6.2%  
+10     77 A      Poppy         $     52,365 $   918,104 +175.0%  ⚠ Volume high relative to liquidity
+
+Top pick: CASH (score 91, grade A) — https://www.geckoterminal.com/solana/pools/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w

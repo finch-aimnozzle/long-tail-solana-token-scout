@@ -4,6 +4,17 @@
 
 Built for the **Superteam "Long Tail" hackathon** (CoinGecko × Superteam), AI Agents track.
 
+**Team:** Finch Aimnozzle — X [@Zeentel](https://x.com/Zeentel) ·
+Superteam [finchaimnozzle](https://superteam.fun/earn/t/finchaimnozzle) ·
+GitHub [finch-aimnozzle](https://github.com/finch-aimnozzle)
+
+**Verified live (11 Dec 2026):** `npm test` 19/19 passing; terminal agent
+ran against the CoinGecko Analyst key and returned a LIVE ranked table
+(top pick CASH, score 91, grade A). Captured output:
+[`demo/agent-live-output.txt`](demo/agent-live-output.txt). Demo video
+(≤3 min): [`demo/long-tail-scout-demo.mp4`](demo/long-tail-scout-demo.mp4),
+script in [`demo/SCRIPT.md`](demo/SCRIPT.md).
+
 ## What it does
 
 Thousands of new Solana pools launch every week, and almost all discovery
