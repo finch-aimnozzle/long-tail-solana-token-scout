@@ -1,6 +1,6 @@
 # Superteam Long Tail — Submission Draft
 
-> Status: DRAFT prepared 11 Dec 2026. Form NOT yet submitted.
+> Status: SUBMITTED 11 Dec 2026 — "Submission Received!" (listing submissions 421 -> 422).
 > Deadline: 15 Dec 2026, 23:59 UTC. Results: 22 Dec 2026.
 > Submit at: https://superteam.fun/earn/hackathon/long-tail
 
@@ -91,5 +91,5 @@ there is no mock chain data.
       (`demo/agent-live-output.txt`, 11 Dec 2026)
 - [x] `.env` git-ignored, key never committed
 - [x] Public GitHub repo pushed (11 Dec 2026)
-- [ ] Demo video uploaded / linked in form
-- [ ] Form submitted before 15 Dec 2026 23:59 UTC
+- [x] Demo video linked in form (repo blob link)
+- [x] Form submitted 11 Dec 2026, before 15 Dec 2026 23:59 UTC deadline
